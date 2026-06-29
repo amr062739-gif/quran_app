@@ -1,0 +1,34 @@
+التطبيق الآن متضمن لكل التحديثات النهائية:
+
+1. حل مشكلة الشاشة البيضاء (تم عمل Error Boundary).
+2. حل مشكلة المتغيرات (Supabase Env).
+3. نافذة التفسير تفتح من الأسفل (Popup).
+4. زر أنيق لحجم الخط ويتحكم في كل الآيات (Aa).
+5. استبدال النجمة بلوجو التطبيق الأصلي.
+6. قائمة مشاركة كاملة منسدلة مع شبكات التواصل.
+7. زر استماع مدمج مع قارئ حقيقي (العفاسي).
+8. ميزة "تسميع القرآن" الجديدة (Tasmeea) مع دعم الذكاء الاصطناعي للتعرف على الصوت.
+9. تحسينات شاملة للأزرار لتناسب الموبايل.
+
+===================
+الخطوة القادمة:
+===================
+الملف الجاهز للرفع تماماً الآن هو الموجود داخل المسار التالي:
+e:\برامجي\برامج حديثة\quran\frontend\dist
+
+طريقة الرفع الآن:
+===================
+الخطوة الأولى: السحب والإفلات (Drag & Drop)
+- افتح موقع Netlify
+- من لوحة التحكم، قم بسحب مجلد "dist" فقط وأفلته في الموقع.
+
+الخطوة الثانية: إضافة متغيرات البيئة (مهم لكي لا تظهر شاشة بيضاء)
+- من Netlify، اذهب إلى: Site configuration > Environment variables
+- أضف المتغيرين التاليين (تأكد من نسخهما بدقة):
+  1. VITE_SUPABASE_URL = https://ljxpwxmtkhxgietccemh.supabase.co
+  2. VITE_SUPABASE_ANON_KEY = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxqeHB3eG10a2h4Z2lldGNjZW1oIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzMwOTI4ODgsImV4cCI6MjA4ODY2ODg4OH0.gDYNNbkV2hFPwyc0aiOkSBeOvGIzjgeRJZrvgyC0BSQ
+
+الخطوة الثالثة والأخيرة:
+- من تبويب (Deploys)، اضغط على "Clear cache and deploy site".
+
+تهانينا! تطبيقك الآن جاهز بأحدث ميزة (التسميع) ومتاح للجميع.
